@@ -29,7 +29,7 @@ export function HeroBanner() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
         >
-          <p className="text-[11px] uppercase tracking-[0.28em] text-ivory/80">Cocoa Beach Contemporary</p>
+          <p className="text-[11px] uppercase tracking-[0.28em] text-ivory/80">Coastal Contemporary</p>
           <h1 className="mt-4 font-serif text-4xl font-normal leading-[1.1] sm:text-5xl md:text-6xl lg:text-[4.25rem]">
             {slide.headline}
           </h1>

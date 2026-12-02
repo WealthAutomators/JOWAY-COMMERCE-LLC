@@ -12,7 +12,7 @@ export function SiteHeader() {
         <Container className="flex h-8 items-center justify-between gap-4 text-[10px] uppercase tracking-[0.18em] sm:h-9 sm:text-[11px]">
           <p className="truncate">Complimentary shipping on orders over $75</p>
           <div className="hidden items-center gap-6 md:flex">
-            <span>Cocoa Beach, FL</span>
+            <span>Coastal contemporary</span>
             <a href={`mailto:${company.email}`} className="transition-opacity hover:opacity-80">
               {company.email}
             </a>

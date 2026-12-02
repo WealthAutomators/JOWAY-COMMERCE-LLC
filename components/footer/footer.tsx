@@ -1,11 +1,10 @@
 import Link from "next/link";
 import Image from "next/image";
-import { company, formatAddressLines } from "@/data/company";
+import { company } from "@/data/company";
 import { footerLinks, paymentMethods } from "@/data/navigation";
 import { Container } from "@/components/ui/container";
 
 export function Footer() {
-  const addressLines = formatAddressLines();
 
   return (
     <footer className="mt-8 border-t border-border bg-deep text-primary-foreground">
@@ -20,11 +19,6 @@ export function Footer() {
               {company.description}
             </p>
             <address className="mt-8 not-italic text-sm leading-relaxed text-primary-foreground/80">
-              {addressLines.map((line) => (
-                <span key={line} className="block">
-                  {line}
-                </span>
-              ))}
               <a
                 href={`mailto:${company.email}`}
                 className="mt-3 inline-block text-primary-foreground underline-offset-4 hover:underline"

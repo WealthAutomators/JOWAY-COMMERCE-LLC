@@ -4,7 +4,7 @@ import "./globals.css";
 import { SiteHeader } from "@/components/navbar/site-header";
 import { Footer } from "@/components/footer/footer";
 import { Providers } from "@/components/providers/Providers";
-import { company, formatAddressInline } from "@/data/company";
+import { company } from "@/data/company";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -28,7 +28,6 @@ export const metadata: Metadata = {
     "contemporary coastal living",
     "modern home",
     "lifestyle retail",
-    "Cocoa Beach",
   ],
   authors: [{ name: company.name }],
   openGraph: {
@@ -56,14 +55,6 @@ const jsonLd = {
       name: company.name,
       email: company.email,
       description: company.description,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: `${company.address.street}, ${company.address.street2}`,
-        addressLocality: company.address.city,
-        addressRegion: company.address.state,
-        postalCode: company.address.zip,
-        addressCountry: "US",
-      },
     },
     {
       "@type": "WebSite",
@@ -80,14 +71,6 @@ const jsonLd = {
       name: company.name,
       description: company.description,
       email: company.email,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: `${company.address.street}, ${company.address.street2}`,
-        addressLocality: company.address.city,
-        addressRegion: company.address.state,
-        postalCode: company.address.zip,
-        addressCountry: "US",
-      },
     },
   ],
 };
@@ -109,7 +92,6 @@ export default function RootLayout({
           <main className="flex-1">{children}</main>
           <Footer />
         </Providers>
-        <span className="sr-only">{formatAddressInline()}</span>
       </body>
     </html>
   );

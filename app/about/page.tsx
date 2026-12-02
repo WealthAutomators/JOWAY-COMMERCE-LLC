@@ -1,4 +1,4 @@
-import { company, formatAddressLines } from "@/data/company";
+import { company } from "@/data/company";
 import { testimonials } from "@/data/testimonials";
 import { PageHero, PageSection } from "@/components/ui/page-layout";
 import { Container } from "@/components/ui/container";
@@ -33,13 +33,11 @@ export default function AboutPage() {
               regular use.
             </p>
             <p className="mt-4">
-              The Cocoa Beach influence is in the light and the pace, not in souvenir graphics. We look
+              The coastal influence is in the light and the pace, not in souvenir graphics. We look
               for materials, silhouettes, and photography that feel calm, modern, and practical. We do
               not invent a longer history than we have: the work is simply to choose well.
             </p>
             <p className="mt-4 text-sm">
-              {formatAddressLines().join(" · ")}
-              <br />
               <a href={`mailto:${company.email}`} className="text-primary underline-offset-4 hover:underline">
                 {company.email}
               </a>
